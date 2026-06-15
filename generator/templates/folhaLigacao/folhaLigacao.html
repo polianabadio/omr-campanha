@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <style>/* {{css}} */</style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-left">
+      <div class="header-top">
+        <img class="logo-candidata" src="{{logoDataUrl}}" />
+
+        <div class="header-info">
+          <div class="title">CAMPANHA ESTADUAL 2026</div>
+
+          <div class="meta">
+            Assessor/lista: <strong>{{assessor}}</strong> <br />
+            Página: <strong>{{paginaAtual}} de {{totalPaginas}}</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <strong>Instruções:</strong><br />
+        1. Preencha completamente apenas uma bolinha por contato com caneta da cor azul.<br />
+        2. Tire foto da folha inteira, com o celular deitado e incluia QR Code.<br />
+        3. Evite sombra, foto tremida ou folha cortada.<br />
+        4. Envie a foto para o o whatsapp do número: +55 62 99999-9999
+      </div>
+    </div>
+
+    <img class="qr" src="{{qrCodeDataUrl}}" />
+  </div>
+
+  <div class="table-area">
+  <span class="marker marker-top-left"></span>
+  <span class="marker marker-top-right"></span>
+  <span class="marker marker-bottom-left"></span>
+  <span class="marker marker-bottom-right"></span>
+  <table>
+    <colgroup>
+      <col style="width: 42px;" />
+      <col style="width: 260px;" />
+      <col style="width: 135px;" />
+      <col style="width: 85px;" />
+      <col style="width: 85px;" />
+      <col style="width: 85px;" />
+      <col style="width: auto;" />
+    </colgroup>
+
+    <thead>
+      <tr>
+        <th class="linha">Linha</th>
+        <th class="nome">Nome</th>
+        <th class="telefone">Telefone</th>
+        <th class="opcao">Apoiador(a)</th>
+        <th class="opcao">Indeciso(a)</th>
+        <th class="opcao">Não apoia</th>
+        <th class="observacoes">Aniversário / Bairro / Observações</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {{linhas}}
+    </tbody>
+  </table>
+  </div>
+</body>
+</html>
